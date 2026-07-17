@@ -7,7 +7,9 @@ import ScrollIndicator from "../effects/ScrollIndicator";
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden min-h-screen flex items-center px-8">
+    <section
+     id="home"
+     className="relative overflow-hidden min-h-screen flex items-center px-8 pt-24">
 
       <BackgroundGlow />
 
