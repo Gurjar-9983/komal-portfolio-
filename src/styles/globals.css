@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #020617;
+  color: #F8FAFC;
+  font-family: Inter, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+body{
+    background:#020617;
+    color:white;
+}
+
+.hero-bg{
+    background:
+    radial-gradient(circle at top left,#0ea5e920,transparent 35%),
+    radial-gradient(circle at bottom right,#8b5cf620,transparent 35%);
+}
+/* ---------- BODY ---------- */
+
+body {
+  margin: 0;
+  background: #020617;
+  color: #F8FAFC;
+  font-family: Inter, sans-serif;
+}
+
+/* ---------- HERO BACKGROUND ---------- */
+
+.hero-bg {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(14,165,233,.20), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(139,92,246,.20), transparent 30%),
+    #020617;
+}
+
+/* Blue Glow */
+
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  top: -150px;
+  left: -150px;
+  border-radius: 50%;
+  background: #06B6D4;
+  filter: blur(150px);
+  opacity: .12;
+}
+
+/* Purple Glow */
+
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  bottom: -150px;
+  right: -150px;
+  border-radius: 50%;
+  background: #8B5CF6;
+  filter: blur(150px);
+  opacity: .12;
+}
