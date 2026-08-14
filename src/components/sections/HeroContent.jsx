@@ -44,9 +44,12 @@ function HeroContent() {
     >
            Download Resume
        </a>
-        <button className="px-6 py-3 rounded-xl border border-cyan-400 text-cyan-400 hover:bg-cyan-500/10 transition">
-    🚀 View Projects
-</button>
+       <a
+           href="#projects"
+           className="inline-flex items-center gap-2 rounded-xl border border-cyan-400 px-6 py-3 font-semibold text-cyan-400 transition hover:bg-cyan-400 hover:text-slate-950"
+       >
+            🚀 View Projects
+         </a>
       </div>
 
       <HeroStats />
