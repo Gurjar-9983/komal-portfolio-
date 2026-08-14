@@ -34,9 +34,14 @@ function Navbar() {
         </ul>
 
         {/* Resume Button */}
-        <button className="hidden md:block bg-cyan-500 px-5 py-2 rounded-lg hover:bg-cyan-400 transition">
-          Resume
-        </button>
+        <a
+            href="/resume/Komal-Gurjar-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden md:block bg-cyan-500 px-5 py-2 rounded-lg font-semibold text-slate-950 hover:bg-cyan-400 transition"
+          >
+             Resume
+        </a>
 
         {/* Mobile Menu */}
         <button className="md:hidden text-white">

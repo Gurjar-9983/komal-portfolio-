@@ -36,7 +36,14 @@ function HeroContent() {
       </p>
 
       <div className="flex gap-4 mt-8">
-        <Button>Download Resume</Button>
+        <a
+         href="/resume/Komal-Gurjar-Resume.pdf"
+          target="_blank"
+           rel="noopener noreferrer"
+           className="inline-flex items-center justify-center rounded-xl bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300"
+    >
+           Download Resume
+       </a>
         <button className="px-6 py-3 rounded-xl border border-cyan-400 text-cyan-400 hover:bg-cyan-500/10 transition">
     🚀 View Projects
 </button>
